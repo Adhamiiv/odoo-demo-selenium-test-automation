@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="headerFLPRO Tests">
+    <test name="Top bar tests on Edge">
+        <classes>
+            <class name="Test.UserStatusTest"/>
+    <class name="Test.LogoutTest"/>
+    <class name="Test.CompanyTest"/>
+</classes>
+</test>
+</suite>
